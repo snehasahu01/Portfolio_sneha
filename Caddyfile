@@ -1,0 +1,7 @@
+# Replace with your domain or VPS IP using sslip.io (e.g. 203-0-113-10.sslip.io)
+YOUR_IP_WITH_DASHES.sslip.io {
+    root * /srv/portfolio/out
+    encode gzip zstd
+    file_server
+    try_files {path} {path}.html /index.html
+}
